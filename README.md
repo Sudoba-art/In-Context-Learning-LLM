@@ -42,9 +42,3 @@ An empirical study of how in-context learning (ICL) changes with the number of e
 
 Both notebooks were run on Google Colab with a GPU. The datasets and models are downloaded automatically from Hugging Face.
 
-## Limitations
-
-- Only 100 validation examples, so results vary by a few points
-- RTE few-shot examples were not label-balanced
-- Instruction formats differ between the two models
-- Results are not directly comparable to fine-tuned baselines
